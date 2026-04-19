@@ -121,12 +121,29 @@ Processed support tickets with:
 5. Run the application:
    ```bash
    python main.py
+
+
+ 6.  If main.py Show Error so 
+ ```bash
+ pip install dotenv 
+  Then 
+  python main.py
+
+
    ```
 
    Or run the Streamlit web interface:
    ```bash
    streamlit run streamlit_app.py
    ```
+
+   7. If "streamlit run streamlit_app.py" do not work
+ ```bash
+ pip install streamlit
+ pip install numpy
+
+ Than
+  streamlit run streamlit_app.py
 
 ### Troubleshooting
 
