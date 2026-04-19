@@ -1,0 +1,8 @@
+crewai
+google-genai
+pydantic
+tenacity
+python-dotenv
+pandas
+matplotlib
+streamlit

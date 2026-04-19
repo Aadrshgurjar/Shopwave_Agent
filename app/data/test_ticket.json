@@ -1,0 +1,8 @@
+[
+  {"id": "T1", "text": "I want refund for my order 123"},
+  {"id": "T2", "text": "My smartwatch stopped working after 2 months"},
+  {"id": "T3", "text": "I received wrong item"},
+  {"id": "T4", "text": "Cancel my order"},
+  {"id": "T5", "text": "Refund my laptop after 20 days"},
+  {"id": "T6", "text": "Refund after 40 days"}
+]

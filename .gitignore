@@ -1,0 +1,76 @@
+# =========================
+# Python cache files
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# =========================
+# Virtual environment
+# =========================
+venv/
+env/
+ENV/
+.venv/
+.shopenv/
+shopenv/
+# =========================
+# Environment variables
+# =========================
+.env
+
+# =========================
+# IDE files
+# =========================
+.vscode/
+.idea/
+*.swp
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Jupyter Notebook checkpoints
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Distribution / build
+# =========================
+build/
+dist/
+*.egg-info/
+
+# =========================
+# Cache files
+# =========================
+.cache/
+.pytest_cache/
+
+# =========================
+# Gemini / API keys (IMPORTANT)
+# =========================
+# Never upload secrets
+*.key
+
+# =========================
+# Project specific (optional)
+# =========================
+output/
+temp/
+
+# Ignore bulky demo assets and video files
+*.mp4
+*.mov
+*.avi
+*.mkv
